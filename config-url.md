@@ -15,11 +15,11 @@ GeoJSON形式は、USGSとEMSCでのみ処理可能です(Otherなどでは未�
 
 ## EMSC
 
-[FDSN EVENT](https://www.seismicportal.eu/fdsn-wsevent.html)。Valueに値を入れ、Generated URLをコピーしてください。失敗するようなら`https://`をつけてください。
+[FDSN EVENT](https://www.seismicportal.eu/fdsn-wsevent.html) Valueに値を入れ、Generated URLをコピーしてください。失敗するようなら`https://`をつけてください。
 
 ## GFZ
 
-[fdsnws-event](https://geofon.gfz-potsdam.de/waveform/builder-event.php)。値を入れ、URLをコピーしてください。
+[fdsnws-event](https://geofon.gfz-potsdam.de/waveform/builder-event.php) 値を入れ、URLをコピーしてください。
 
 ## Early-est
 
