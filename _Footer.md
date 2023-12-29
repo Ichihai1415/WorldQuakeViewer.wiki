@@ -1,1 +1,1 @@
-# [設定](config-info.md)
+# [設定の詳細情報](config-info.md)
