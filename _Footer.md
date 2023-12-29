@@ -1,1 +1,1 @@
-<!--footer-->
+# [設定](config-info.md)
