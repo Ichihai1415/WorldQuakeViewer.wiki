@@ -2,4 +2,4 @@
 
 ## [設定の詳細情報](config-info)
 
-## [詳細情報](column)
+## [その他の情報](column)
