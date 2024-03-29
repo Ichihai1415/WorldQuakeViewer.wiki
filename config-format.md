@@ -1,6 +1,6 @@
 # フォーマットの詳細情報
 
-2023/12/29 更新(v1.2.0)
+2024/03/29 更新(v1.2.2)
 
 ## 概要
 
@@ -38,6 +38,7 @@
 - `[ID]`: ID(データ元ごとに異なる)　ほとんどが詳細ページのURLのIDと同じです。
 - `[HypoJP]`: 日本語の震源名　[気象庁防災情報XMLフォーマット　技術資料　個別コード表](http://xml.kishou.go.jp/tec_material.html)より。
 - `[HypoEN]`: 英語の震源名　[Wikipedia - "Flinn-Engdahl regionalization"](https://en.wikipedia.org/wiki/Flinn-Engdahl_regionalization)より。
+- `[HypoUSER]`: ユーザー指定の震源名([#ユーザー指定の震央名](#ユーザー指定の震央名)を参照)
 - `[Lat10]` `[Lon10]`: それぞれ十進数の緯度、経度
 - `[LatNS]` `[LonEW]`: それぞれNかS、EかW(北緯か南緯、東経か西経)
 - `[LatNSJP]` `[LonEWJP]`: それぞれ北緯か南緯、東経か西経
@@ -61,3 +62,9 @@
 ## カスタム置換
 
 設定のTextReplaceで指定した置換を行います(oldValueの値をnewValueの値に順番に)。
+
+## 詳細
+
+### ユーザー指定の震央名
+
+日本語・英語以外で震央を表示したい場合、辞書を作成することで可能です。`LL2FERC.FromFile.csv`というファイルを作り、コードと震央名の対応表を作成してください。例として`LL2FERC.FromFile.sample.ja.csv`(日本語)と`LL2FERC.FromFile.sample.en-US.csv`(英語)を同梱しています。起動時に読み込むため、反映させるには再起動してください。
