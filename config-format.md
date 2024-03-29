@@ -38,7 +38,7 @@
 - `[ID]`: ID(データ元ごとに異なる)　ほとんどが詳細ページのURLのIDと同じです。
 - `[HypoJP]`: 日本語の震源名　[気象庁防災情報XMLフォーマット　技術資料　個別コード表](http://xml.kishou.go.jp/tec_material.html)より。
 - `[HypoEN]`: 英語の震源名　[Wikipedia - "Flinn-Engdahl regionalization"](https://en.wikipedia.org/wiki/Flinn-Engdahl_regionalization)より。
-- `[HypoUSER]`: ユーザー指定の震源名([#ユーザー指定の震央名](#ユーザー指定の震央名)を参照)
+- `[HypoUSER]`: ユーザー指定の震央名([#ユーザー指定の震央名](#ユーザー指定の震央名)を参照)
 - `[Lat10]` `[Lon10]`: それぞれ十進数の緯度、経度
 - `[LatNS]` `[LonEW]`: それぞれNかS、EかW(北緯か南緯、東経か西経)
 - `[LatNSJP]` `[LonEWJP]`: それぞれ北緯か南緯、東経か西経
